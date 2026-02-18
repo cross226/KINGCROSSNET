@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KING CROSS | Premium Data Deals</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+/* Background Gold Glow */
+body::before{
+content:"";
+position:fixed;
+width:200%;
+height:200%;
+background:radial-gradient(circle, rgba(255,215,0,0.08) 1px, transparent 1px);
+background-size:60px 60px;
+animation:bgMove 25s linear infinite;
+z-index:-1;
+}
+@keyframes bgMove{
+0%{transform:translate(0,0);}
+100%{transform:translate(-300px,-300px);}
+}
+
+/* Navbar */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#111;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+color:gold;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:gold;
+}
+
+/* Hero Section */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h2{
+font-size:50px;
+letter-spacing:3px;
+}
+
+.hero p{
+margin-top:20px;
+color:gold;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 30px;
+border-radius:40px;
+background:gold;
+color:black;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+}
+
+/* Sections */
+.section{
+padding:100px 10%;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:40px;
+color:gold;
+font-size:35px;
+}
+
+/* Cards */
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+width:280px;
+border-radius:20px;
+transition:0.4s;
+box-shadow:0 0 20px rgba(255,215,0,0.2);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 0 30px gold;
+}
+
+.card h3{
+margin-bottom:15px;
+color:gold;
+}
+
+/* Contact */
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>KING CROSS</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<h2>PREMIUM DATA DEALS</h2>
+<p>Fast • Reliable • Affordable</p>
+<a href="https://wa.me/27645202986" class="btn">Order on WhatsApp</a>
+</section>
+
+<section class="section" id="pricing">
+<h2>Vodacom (40 Days Validity)</h2>
+<div class="cards">
+<div class="card">
+<h3>30GB</h3>
+<p>R130</p>
+</div>
+<div class="card">
+<h3>60GB</h3>
+<p>R180</p>
+</div>
+</div>
+
+<h2 style="margin-top:60px;">MTN Data</h2>
+<div class="cards">
+<div class="card">
+<h3>30GB</h3>
+<p>R140</p>
+</div>
+<div class="card">
+<h3>60GB</h3>
+<p>R190</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+<h2>About KING CROSS</h2>
+<p>
+KING CROSS provides affordable Vodacom and MTN data bundles
+with fast delivery and trusted service. We prioritize customer
+satisfaction, reliability, and secure transactions.
+</p>
+</section>
+
+<section class="section contact" id="contact">
+<h2>Contact Us</h2>
+<p>📱 WhatsApp: 064 520 2986</p>
+<p>📨 Telegram: <a href="https://t.me/Kingcross064" style="color:gold;">@Kingcross064</a></p>
+<a href="https://wa.me/27645202986" class="btn">Chat Now</a>
+</section>
+
+<footer>
+© 2026 KING CROSS. All Rights Reserved.
+</footer>
+
+</body>
+</html>
